@@ -73,7 +73,7 @@ Requires **Python** on your PATH for the check to run.
 
 ### Large `screen1.mp4`
 
-If **`wallpaper/screen1.mp4`** is too large for normal Git, use **[Git LFS](https://git-lfs.com/)** (`git lfs track "wallpaper/screen1.mp4"`) and commit `.gitattributes` with the LFS rules.
+**`wallpaper/screen1.mp4`** is in the repo (about 21 MiB), under GitHub’s 100 MiB limit, so CI can see the dark-mode wallpaper the manifest names. If a replacement ever exceeds that limit, use **[Git LFS](https://git-lfs.com/)** (`git lfs track "wallpaper/screen1.mp4"`) and commit `.gitattributes` with the LFS rules.
 
 ### CI
 
